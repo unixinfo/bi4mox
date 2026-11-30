@@ -1,0 +1,6 @@
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+docs/index.bak.html
+docs/indexbak.html
+docs/.vitepress/config - 副本.js

@@ -8,7 +8,7 @@
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
     "preview": "vitepress preview docs",
-    "deploy": "npm run build && cp docs/.vitepress/dist/index.html docs/.vitepress/dist/404.html"
+    "deploy": "npm run build && node scripts/sync-docs.mjs"
   },
   "keywords": [],
   "author": "BI4MOX",

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="业余无线电 Logo">
+  <rect width="256" height="256" rx="48" fill="#3c8772"/>
+  <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 108a60 60 0 0 1 104 0"/>
+    <path d="M96 132a36 36 0 0 1 64 0"/>
+    <path d="M128 156v52"/>
+    <path d="M96 216h64"/>
+  </g>
+  <circle cx="128" cy="154" r="12" fill="#ffffff"/>
+</svg>
